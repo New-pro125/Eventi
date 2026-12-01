@@ -66,6 +66,7 @@ export function LoginForm() {
             render={({ field }) => (
               <FormItem>
                 <FormLabel>{t("fields.email")}</FormLabel>
+                data{" "}
                 <FormControl>
                   <Input
                     {...field}

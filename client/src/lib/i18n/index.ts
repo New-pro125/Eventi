@@ -75,5 +75,5 @@ export const i18nReady = i18n
       useSuspense: false,
     },
   })
-  .then(loadDateFnsLocale(getCurrentLanguage()));
+  .then(() => loadDateFnsLocale(getCurrentLanguage()));
 export default i18n;
